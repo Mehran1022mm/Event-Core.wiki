@@ -28,4 +28,5 @@ Titles:
 * `Prefix "&c&lEVENT&f&l »"`: Is The Main Plugin Prefix That You'll See Everywhere.
 * `EventServer: "event"`: In The Double Quotes You Must Put Your Event Server That Is Connected To BungeeCord.
 * `Duration: 300` In This Part, You Must Define The Duration Of An Event. Default Is 300 Seconds.
-* `Messages` You Can Change Every Message From This Plugin In This Section.
+* `Messages:` You Can Change Every Message From This Plugin In This Section.
+* `Titles:` Titles Default Settings
